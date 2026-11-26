@@ -1,5 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <ItemGroup>
-    <ProjectReference Include="../Odp.Vezba06.Domain/Odp.Vezba06.Domain.csproj" />
-  </ItemGroup>
-</Project>
